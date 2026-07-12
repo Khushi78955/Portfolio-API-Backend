@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken";
 
-export const generateToken = ({id}) => {
+export const generateTokens = ({id}) => {
     const accessToken = jwt.sign(
         {id},
         process.env.ACCESS_TOKEN_SECRET,
